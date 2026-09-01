@@ -1,0 +1,426 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contato</title>
+<style>
+    body {
+    display: flexbox;
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 4vw;
+    background-color: wheat;
+    justify-content: space-between;
+}
+
+header img {
+    height: 4vw;
+    width: 4vw;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 1vw;
+    margin: auto;
+    font-size: 1.5vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lista1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 a:hover {
+    color: red;
+
+}
+
+#listcontato {
+color: whitesmoke;
+background-color: red;
+border-radius: 10px;
+width: 9vw;
+}
+
+.divpai {
+    display: flex;
+    margin: auto;
+    background-color: wheat;
+    width: 90vw;
+    height: 40vw;
+    margin-top: 2vw;
+    padding-bottom: 2vw;
+    border-radius: 100vw 10vw 100vw 10vw;
+
+}
+
+.dadospai {
+    width: 70%;
+    display: flex;
+    margin: auto;
+    text-align: center;
+}
+
+.titulocontato{
+    margin-left: 15vw;
+}
+
+.primsection {
+    display: block;
+    text-align: center;
+    margin: auto;
+}
+
+.primdiv {
+    width: 50w;
+    height: auto;
+    margin-top: -16vw;
+}
+
+.logocontato {
+    width: 40vw;
+    margin-top: -5vw;
+    margin-left: 5vw;
+}
+
+.titulocontato {
+    font-size: 2vw;
+    text-align: center;
+}
+
+.segundiv {
+    display: grid;
+    grid-template-columns: 16vw;
+    gap: 1vw;
+    text-align: left;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: -3vw;
+    margin-top: 5vw;
+}
+
+.segundiv a {
+    font-size: 1.5vw;
+    margin-top: auto;
+    margin-bottom: auto;
+    margin-left: 1vw;
+    align-items: center;
+    text-align: center;
+}
+
+.segundiv .divwhats {
+    display: flex;
+    background-color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    border-radius: 100px;
+    width: 15vw;
+}
+
+.divwhats:hover {
+    background-color: red;
+
+    a {
+        color: white;
+    }
+}
+
+.divwhats .linkwhats {
+    margin-left: 1.5vw;
+}
+
+.segundiv .divinsta {
+    display: flex;
+    background-color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    border-radius: 100px;
+    width: 18vw;
+}
+
+.divinsta:hover {
+    background-color: red;
+
+    a {
+        color: white;
+    }
+}
+
+.divemail img {
+    margin-left: 0.7vw;
+}
+
+.segundiv .divemail {
+    display: flex;
+    background-color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    border-radius: 100px;
+    width: 26vw;
+}
+
+.divemail:hover {
+    background-color: red;
+
+    a {
+        color: white;
+    }
+}
+
+.segundiv img {
+    width: 3vw;
+    text-align: center;
+    align-items: center;
+}
+
+@media only screen and (min-width: 200px) and (max-width: 1024px) {
+
+    body {
+    display: flexbox;
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: auto;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 6vw;
+    background-color: wheat;
+    justify-content: space-between;
+}
+
+header img {
+    height: 6vw;
+    width: 6vw;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 1vw;
+    margin: auto;
+    font-size: 3vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lista1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 a:hover {
+    color: red;
+
+}
+
+.divpai {
+    display: block;
+    margin: auto;
+    background-color: wheat;
+    width: 90vw;
+    height: 85vh;
+    margin-top: 2vw;
+    padding-bottom: 2vw;
+    border-radius: 10vw 10vw 10vw 10vw;
+
+}
+
+.dadospai {
+    width: 90%;
+    display: flex;
+    margin: auto;
+    text-align: center;
+}
+
+.titulocontato{
+    margin-left: 15vw;
+}
+
+.primsection {
+    display: block;
+    text-align: center;
+    margin: auto;
+}
+
+.primdiv {
+    width: 70w;
+    height: 100vh;
+    margin-top: -8vh;
+}
+
+.logocontato {
+    width: 75vw;
+    margin-top: -36vh;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.titulocontato {
+    font-size: 6vw;
+    text-align: center;
+    margin: auto;
+    margin-top: 3vw;
+}
+
+.segundiv {
+    display: flex;
+    flex-direction: column-reverse;
+    grid-template-columns: 16vw;
+    gap: 1vw;
+    text-align: left;
+    align-items: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: -3vw;
+    margin-top: 30vh;
+}
+
+.segundiv a {
+    font-size: 5vw;
+    margin-bottom: auto;
+    margin-left: 1vw;
+    align-items: center;
+    text-align: center;
+}
+
+.segundiv .divwhats {
+    display: flex;
+    background-color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    border-radius: 100px;
+    width: 30vw;
+}
+
+.divwhats:hover {
+    background-color: red;
+
+    a {
+        color: white;
+    }
+}
+
+.divwhats .linkwhats {
+    margin-left: 1.5vw;
+}
+
+.segundiv .divinsta {
+    display: flex;
+    background-color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    border-radius: 100px;
+    width: 52vw;
+}
+
+.divinsta:hover {
+    background-color: red;
+
+    a {
+        color: white;
+    }
+}
+
+.divemail img {
+    margin-left: 0.7vw;
+}
+
+.segundiv .divemail {
+    display: flex;
+    background-color: whitesmoke;
+    text-align: center;
+    align-items: center;
+    border-radius: 100px;
+    width: 76vw;
+}
+
+.divemail:hover {
+    background-color: red;
+
+    a {
+        color: white;
+    }
+}
+
+.segundiv img {
+    width: 5vw;
+    text-align: center;
+    align-items: center;
+}
+    
+}
+
+</style>
+</head>
+
+<body>
+    <header>
+        <img class="logo" src="Destinos.png" alt="" />
+        <ul class="lista1">
+            <li><a href="index.html">Home</a></li>
+            <li>
+                <a href="agencias.html">Agências</a>
+            </li>
+            <li>
+                <a href="hospedagem.html">Hospedagem</a>
+            </li>
+            <li>
+                <a id="listcontato" href="contato.html">Contato</a>
+            </li>
+        </ul>
+    </header>
+    <div class="divpai">
+        <article class="dadospai">
+            <section class="primsection">
+                <p class="titulocontato">
+                    Seu destino merece ser visto! <br />Fale com a gente e coloque seu
+                    hotel ou agência de viagens no nosso portal
+                </p>
+                <div class="segundiv">
+                    <div class="divemail">
+                        <img class="logogmail" src="logogmail.png" alt="link email" />
+                        <a href="">destinosmaranhao@gmail.com</a>
+                    </div>
+                    <div class="divinsta">
+                        <img class="logoinsta" src="logoinsta.png" alt="link instagram" />
+                        <a href="">@destinosmaranhao</a>
+                    </div>
+                    <div class="divwhats">
+                        <img class="logowhats" src="logowhats.png" alt="link whatsapp" />
+                        <a class="linkwhats" href="">Whatsapp</a>
+                    </div>
+                </div>
+                <div class="primdiv">
+                    <img class="logocontato" src="Destinos.png" alt="logo destinosmaranhao" />
+                </div>
+            </section>
+        </article>
+    </div>
+</body>
+
+</html>

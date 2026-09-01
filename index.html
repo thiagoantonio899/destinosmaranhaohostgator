@@ -1,0 +1,707 @@
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinos Maranhão</title>
+    <style>
+        body {
+    display: flexbox;
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 4vw;
+    background-color: wheat;
+    justify-content: space-between;
+}
+
+header img {
+    height: 4vw;
+    width: 4vw;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 1vw;
+    margin: auto;
+    font-size: 1.5vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lista1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 a:hover {
+    color: red;
+
+}
+
+.principal {
+    font-size: 1vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo1 {
+    width: 6vw;
+}
+
+.cont1 {
+    display: flex;
+    width: 100%;
+    margin: 1vw;
+    align-items: center;
+    justify-content: center;
+    font-size: 1vw;
+}
+
+.cont1 img {
+    width: 5%;
+}
+
+.slides {
+    display: flex;
+    width: 50vw;
+    margin: auto;
+}
+
+.slides img {
+    width: 90%;
+    margin: auto;
+}
+
+.lugares {
+    display: flex;
+    flex-wrap: wrap;
+    width: 60%;
+    margin: auto;
+    margin-top: 10px;
+    background-color: white;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    gap: 1vw;
+    padding: 1vw;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.lugares img {
+    border-radius: 30px;
+    box-shadow: crimson;
+}
+
+.lugares img:hover {
+    opacity: 0.5;
+    width: 105%;
+
+}
+
+.lencois {
+    width: 23%;
+    display: flexbox;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.lencois img {
+    width: 100%;
+}
+
+.alcantara {
+    display: flexbox;
+    width: 23%;
+    flex-wrap: wrap;
+    text-align: center;
+}
+
+.alcantara img {
+    width: 100%;
+}
+
+.titulo1 {
+    margin: auto;
+    font-weight: bold;
+    font-size: 1vw;
+}
+
+.saoluis {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.saoluis img {
+    width: 100%;
+}
+
+.chapadadasmesas {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.chapadadasmesas img {
+    width: 100%;
+}
+
+.barreirinhas {
+    display: flexbox;
+    width: 23%;
+    text-align: center;
+}
+
+.barreirinhas img {
+    width: 100%;
+}
+
+.atins {
+    width: 23%;
+    text-align: center;
+    display: flexbox;
+}
+
+.atins img {
+    width: 100%;
+    margin: auto;
+}
+
+.carolina {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.carolina img {
+    width: 100%;
+}
+
+.morros {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.morros img {
+    width: 100%;
+}
+
+.pinheiro {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.pinheiro img {
+    width: 100%;
+}
+
+
+.santoamaro {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.santoamaro img {
+    width: 100%;
+}
+
+.raposa {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.raposa img {
+    width: 100%;
+}
+
+.barradocorda {
+    width: 23%;
+    text-align: center;
+    display: flexbox;
+}
+
+.barradocorda img {
+    width: 100%;
+}
+
+.guimaraes {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.guimaraes img {
+    width: 100%;
+}
+
+.cururupu {
+    width: 23%;
+    display: flexbox;
+    text-align: center;
+}
+
+.cururupu img {
+    width: 100%;
+}
+
+.testejs {
+    font-size: 30px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: auto;
+}
+
+@media only screen and (min-width: 320px) and (max-width: 1024px) {
+    * {
+        margin: 0;
+        padding: 0;
+    }
+
+    body {
+        display: flexbox;
+        background-color: antiquewhite;
+        width: 100%;
+    }
+
+    header {
+        display: flex;
+        width: 100%;
+        height: 6vw;
+        background-color: wheat;
+    }
+
+    header img {
+        display: none;
+    }
+
+    a {
+        text-decoration: none;
+        color: black;
+        font-size: 4vw;
+    }
+
+    .logo {
+        width: 2vw;
+    }
+
+    .lista1 {
+        display: flex;
+        text-decoration: none;
+        list-style: none;
+        gap: 1vw;
+        margin: auto;
+        font-size: 1.2vw;
+    }
+
+    .lista1 a {
+        text-decoration: none;
+        color: black;
+    }
+
+    .cont1 {
+        display: flex;
+        width: 100%;
+        margin: 1vw;
+        align-items: center;
+        justify-content: center;
+        font-size: 4vw;
+    }
+
+    .cont1 img {
+        width: 20vw;
+    }
+
+    .slides {
+    display: flex;
+    width: 90%;
+    margin: auto;
+}
+
+    .slides img {
+    width: 100%;
+    margin: auto;
+}
+
+    .lugares {
+        display: flexbox;
+        flex-wrap: wrap;
+        width: 90%;
+        margin: auto;
+        margin-top: 10px;
+        background-color: white;
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        align-items: center;
+    }
+
+    .lencois {
+        width: 300px;
+        display: flexbox;
+        flex-wrap: wrap;
+        text-align: center;
+        margin: auto;
+    }
+
+    .lencois img {
+        width: 100%;
+    }
+
+    .alcantara {
+        display: flexbox;
+        width: 300px;
+        flex-wrap: wrap;
+        text-align: center;
+    }
+
+    .alcantara img {
+        width: 100%;
+    }
+
+    .titulo1 {
+        margin: auto;
+        font-weight: bold;
+        font-size: 8vw;
+    }
+
+    .saoluis {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .saoluis img {
+        width: 100%;
+    }
+
+    .chapadadasmesas {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .chapadadasmesas img {
+        width: 100%;
+    }
+
+    .barreirinhas {
+        display: flexbox;
+        width: 300px;
+        text-align: center;
+    }
+
+    .barreirinhas img {
+        width: 100%;
+    }
+
+    .atins {
+        width: 300px;
+        text-align: center;
+        display: flexbox;
+    }
+
+    .atins img {
+        width: 100%;
+        margin: auto;
+    }
+
+    .carolina {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .carolina img {
+        width: 100%;
+    }
+
+    .morros {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .morros img {
+        width: 100%;
+    }
+
+    .pinheiro {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .pinheiro img {
+        width: 100%;
+    }
+
+    .santoamaro {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .santoamaro img {
+        width: 100%;
+    }
+
+    .raposa {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .raposa img {
+        width: 100%;
+    }
+
+    .barradocorda {
+        width: 300px;
+        text-align: center;
+        display: flexbox;
+    }
+
+    .barradocorda img {
+        width: 100%;
+    }
+
+    .guimaraes {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .guimaraes img {
+        width: 100%;
+    }
+
+    .cururupu {
+        width: 300px;
+        display: flexbox;
+        text-align: center;
+    }
+
+    .cururupu img {
+        width: 100%;
+    }
+
+}
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <img class="logo" src="Destinos.png" alt="">
+        <ul class="lista1">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="agencias.html">Agências</a></li>
+            <li><a href="hospedagem.html">Hospedagem</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </header>
+
+    <div class="principal">
+        <h1>Destinos Maranhão</h1>
+        <img class="logo1" src="Destinos.png" alt="">
+    </div>
+        <div class="slides">
+                <img src="ads/banner1.png" alt="banner">
+    </div>
+    <nav class="lugares">
+        <a href="">
+            <div class="lencois">
+                <a href=""><img class="imglencois1" src="lugares/lencois1.png" alt="">
+                    <p class="titulo1">Lençóis maranhenses:</p>
+                </a>
+                <p>Localizado na região nordeste do estado, o Parque Nacional dos Lençóis Maranhenses é uma área de
+                    proteção ambiental que abrange cerca de 155 mil hectares de dunas, lagoas e manguezais. Sua
+                    paisagem
+                    única é formada por extensas dunas de areia branca que se estendem até onde os olhos podem ver,
+                    contrastando com as lagoas de água cristalina que se formam entre elas durante a estação
+                    chuvosa.
+                </p>
+            </div>
+
+            <div class="pinheiro">
+                <a href="">
+                    <img src="lugares/Pinheiro1.jpeg" alt="">
+                    <p class="titulo1">Pinheiro</p>
+                </a>
+                <p>Muito conhecida por seu carnaval que atrai turistas de todo o Brasil e do mundo, também é rica em
+                    cultrua, culinária e natureza. Cercada de campos, rios e florestas, Pinheiro é a cidade ideal
+                    para
+                    quem quer tranquilidade e sossego</p>
+            </div>
+
+            <div class="alcantara">
+                <a href="">
+                    <img src="lugares/alcantara1.png" alt="">
+                    <p class="titulo1">Alcântara:</p>
+                </a>
+                <p> Uma cidade histórica com charmosas ruas de pedra e casarões coloniais. Além de seu patrimônio
+                    arquitetônico, Alcântara também é conhecida pelo turismo espacial, abrigando o Centro de
+                    Lançamento
+                    de Alcântara (CLA), que pode ser visitado mediante autorização.</p>
+            </div>
+
+            <div class="saoluis">
+                <a href="">
+                    <img src="lugares/saoluis1.jpeg" alt="">
+
+                    <p class="titulo1">São Luís:</p>
+                </a>
+                <p> A capital do estado, conhecida por seu centro histórico preservado, que é Patrimônio Mundial da
+                    UNESCO. As ruas de paralelepípedos, os casarões coloniais e os azulejos portugueses são atrações
+                    imperdíveis. Além disso, as praias próximas, como Calhau e São Marcos, oferecem belas paisagens
+                    e
+                    atividades como passeios de barco e esportes aquáticos.</p>
+            </div>
+
+            <div class="chapadadasmesas">
+                <a href="">
+                    <img src="lugares/chapadadasmesas1.jpeg" alt="">
+
+                    <p class="titulo1">Chapada das mesas</p>
+                </a>
+                <p> Localizada no sul do Maranhão, a Chapada das Mesas é uma região de beleza cênica deslumbrante,
+                    caracterizada por formações rochosas imponentes, cachoeiras exuberantes, cavernas misteriosas e
+                    rica
+                    biodiversidade. É um destino ideal para os amantes da natureza, ecoturismo e aventura.
+                </p>
+            </div>
+
+            <div class="barreirinhas">
+                <a href="">
+                    <img src="lugares/barreirinhas1.jpeg" alt="">
+                    <p class="titulo1">Barreirinhas</p>
+                </a>
+                <p>Porta de entrada para o Parque Nacional dos Lençóis Maranhenses, famoso por suas dunas de areia
+                    branca e lagoas de água cristalina. Os passeios de jipe ou barco pelos Lençóis são experiências
+                    únicas, onde os visitantes podem se maravilhar com a beleza natural da região.</p>
+            </div>
+
+            <div class="guimaraes">
+                <a href="">
+                    <img src="lugares/guimaraes1.jpg" alt="">
+                    <p class="titulo1">Guimarães</p>
+                </a>
+                <p>A cidade é abençoada por uma natureza exuberante, com praias paradisíacas, rios de águas muito
+                    geladas e transparentes e manguezais
+                    que convidam os turistas a desfrutarem de atividades ao ar livre, como passeios de barco e
+                    banhos de
+                    mar.</p>
+            </div>
+
+            <div class="cururupu">
+                <a href="">
+                    <img src="lugares/cururupu1.jpeg" alt="">
+                    <p class="titulo1">Cururupu</p>
+                </a>
+                <p>A natureza exuberante ao redor de Cururupu também oferece opções para o ecoturismo e turismo de
+                    aventura. Os turistas podem explorar os manguezais em passeios de barco, fazer trilhas pela Mata
+                    Atlântica em busca de cachoeiras e nascentes de rios, e observar a fauna e flora locais em áreas
+                    de
+                    preservação ambiental.</p>
+            </div>
+
+            <div class="atins">
+                <a href="">
+                    <img src="lugares/atins1.jpeg" alt="atins">
+                    <p class="titulo1">Atins</p>
+                </a>
+                <p> Localizada na região nordeste do Maranhão, Atins é uma vila de pescadores situada na península
+                    de
+                    Caburé, próxima ao Parque Nacional dos Lençóis Maranhenses. Conhecida por sua beleza natural
+                    intocada e atmosfera tranquila, Atins atrai visitantes em busca de praias desertas, dunas
+                    imponentes
+                    e uma experiência autêntica em contato com a natureza.</p>
+            </div>
+
+            <div class="carolina">
+                <a href="">
+                    <img src="lugares/carolina1.jpeg" alt="carolina">
+                    <p class=titulo1>Carolina</p>
+                </a>
+                <p>Outro destino popular para quem busca contato com a natureza. Localizada próxima ao Parque
+                    Nacional
+                    da Chapada das Mesas, Carolina oferece cenários deslumbrantes, como o complexo de cachoeiras da
+                    Pedra Caída, onde é possível fazer trilhas, tomar banho em piscinas naturais e praticar esportes
+                    radicais.</p>
+            </div>
+
+            <div class="morros">
+                <a href="">
+                    <img src="lugares/morros1.jpeg" alt="">
+                    <p class="titulo1">Morros</p>
+                </a>
+                <p>Morros é uma cidade localizada a cerca de 100 km de São Luís, a capital do Maranhão, e é
+                    conhecida
+                    por suas belas paisagens naturais e opções de ecoturismo. A região é marcada por montanhas,
+                    cachoeiras, rios e trilhas, que oferecem oportunidades para atividades ao ar livre como
+                    trekking,
+                    rapel, canoagem e banhos em piscinas naturais.</p>
+            </div>
+
+            <div class="santoamaro">
+                <a href="">
+                    <img src="lugares/santoamaro1.jpeg" alt="">
+                    <p class="titulo1">Santo Amaro</p>
+                </a>
+                <p>Os turistas podem desfrutar de passeios de 4x4 pelas dunas, explorar trilhas e fazer caminhadas,
+                    admirando as vistas deslumbrantes das lagoas cristalinas e das dunas de areia branca. Além
+                    disso, a
+                    região oferece uma variedade de oportunidades para observação de pássaros e vida selvagem, com a
+                    chance de avistar aves como garças, guarás e tuiuiús, além de outros animais nativos.</p>
+            </div>
+
+            <div class="raposa">
+                <a href="">
+                    <img src="lugares/raposa1.jpeg" alt="">
+                    <p class="titulo1">Raposa</p>
+                </a>
+                <p>Além das praias, Raposa também é famosa pela sua culinária, especialmente frutos do mar frescos.
+                    Os
+                    visitantes podem desfrutar de deliciosos pratos em restaurantes à beira-mar, proporcionando uma
+                    experiência gastronômica única.</p>
+            </div>
+
+            <div class="barradocorda">
+                <a href="">
+                    <img src="lugares/barradocorda1.jpeg" alt="">
+                    <p class="titulo1">Barra do Corda</p>
+                </a>
+                <p>A principal atração de Barra do Corda é o seu cenário natural deslumbrante, com rios, cachoeiras
+                    e
+                    áreas de mata preservada. Os turistas podem desfrutar de atividades ao ar livre, como banhos de
+                    rio,
+                    trilhas e passeios de barco, em lugares como o Rio Corda e a Cachoeira do Urubu, proporcionando
+                    momentos de relaxamento e contato direto com a natureza.</p>
+            </div>
+    </nav>
+
+</body>
+
+</html>

@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Agências</title>
+  <style>
+    body {
+    display: block;
+    background-color: #faebd7;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 4vw;
+    background-color: #f5deb2;
+    justify-content: space-between;
+}
+
+header img {
+    height: 4vw;
+    width: 4vw;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 1vw;
+    margin: auto;
+    font-size: 1.5vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lista1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 a:hover {
+    color: red;
+
+}
+
+.titulo1 {
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1vw;
+}
+
+h3 {
+    margin: auto;
+    text-align: center;
+    font-size: 2vw;
+}
+
+.articleagencias {
+    display: grid;
+    width: 70vw;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    gap: 1vw;
+    grid-template-columns: auto auto;
+}
+
+section{
+    display: block;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.divimg{
+    display: flex;
+    background-color: white;
+
+}
+
+.articleagencias .logoagencia{
+    width: 15vw;
+}
+
+.divtxt{
+    display: block;
+    font-size: 1.5vw;
+    width: auto;
+    margin-left: 1vw;
+    margin-top: auto;
+    margin-bottom: auto;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.minilogos{
+    width: 2.5vw;
+}
+
+@media only screen and (min-width: 200px) and (max-width: 1024px) {
+body {
+    display: block;
+    background-color: #faebd7;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 6vw;
+    background-color: #f5deb2;
+    justify-content: space-between;
+}
+
+header img {
+    height: 6vw;
+    width: 6vw;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 1vw;
+    margin: auto;
+    font-size: 4vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lista1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 a:hover {
+    color: red;
+
+}
+
+.titulo1 {
+    justify-content: center;
+    text-align: center;
+    margin: auto;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1vw;
+}
+
+h3 {
+    margin: auto;
+    text-align: center;
+    font-size: 4vw;
+}
+
+.articleagencias {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+    gap: 1vw;
+    grid-template-columns: auto auto;
+}
+
+section{
+    display: block;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+.divimg{
+    display: flex;
+    background-color: white;
+}
+
+.articleagencias .logoagencia{
+    width: 50%;
+}
+
+.divtxt{
+    display: block;
+    font-size: 50%;
+    width: auto;
+    margin-left: 1vw;
+    margin-top: auto;
+    margin-bottom: auto;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.minilogos{
+    width: 20%;
+}
+}
+
+  </style>
+</head>
+
+<body>
+  <header>
+    <img class="logo" src="Destinos.png" alt="" />
+    <ul class="lista1">
+      <li><a href="index.html">Home</a></li>
+      <li>
+        <a href="agencias.html">Agências</a>
+      </li>
+      <li>
+        <a href="hospedagem.html">Hospedagem</a>
+      </li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+  </header>
+  <div class="divconteudo">
+    <h3>Agências</h3>
+
+    <article class="articleagencias">
+      <section class="section1">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/caminhos de atins.jpg" alt="caminhos de atins">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="https://www.instagram.com/caminhos_de_atins/">@caminhos_de_atins</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="https://maps.app.goo.gl/TMsQ4RZs1sQ1s23GA">
+                Atins
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="https://wa.me/message/CUED6DWBEPLMN1">Whatsapp</a>
+            </div>
+
+      </section>
+      <section class="section2">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/malapronta.jpg" alt="malapronta">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="https://www.instagram.com/malapronta.viagempho/">@malapronta</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="https://maps.app.goo.gl/kWBTRRk57XUoiokv7">
+                Pinheiro
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="https://w.app/mala_pronta">Whatsapp</a>
+            </div>
+
+      </section>
+
+      <section class="section3">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/agenciapenaareia.jpg" alt="Agencia pé na areia">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="">@pe_na_areia</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="">
+                Balsas
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="">Whatsapp</a>
+            </div>
+
+      </section>
+
+      <section class="section4">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/Veianis.jpg" alt="Agencia Veianis">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="">@Veianis</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="">
+                São Bento
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="">Whatsapp</a>
+            </div>
+
+      </section>
+
+      <section class="section5">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/Palmeira aventuras.jpg" alt="Agencia Palmeira aventuras">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="">@Palmeira_aventuras</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="">
+                Bequimão
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="">Whatsapp</a>
+            </div>
+
+      </section>
+
+      <section class="section6">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/ancoraviagens.jpg" alt="Agencia Âncora viagens">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="">@Âncora_viagens</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="">
+                Alcântara
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="">Whatsapp</a>
+            </div>
+
+      </section>
+
+      <section class="section7">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/Aquarela turismo.png" alt="Agencia Aquarela turismo">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="">@Aquarelaturismo</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="">
+                Imperatriz
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="">Whatsapp</a>
+            </div>
+
+      </section>
+
+      <section class="section8">
+        <div class="divimg">
+          <img class="logoagencia" src="agencias/maranhaoviagens.png" alt="Agencia Maranhão viagens">
+          <div class="divtxt">
+            <div class="instagramoption">
+              <img class="minilogos" src="logoinsta.png" alt="logo instagram">
+              <a class="linkinsta" href="">@maranhaoviagens</a>
+            </div>
+
+            <div class="gpsoption">
+              <img class="minilogos" src="logogps" alt="logo maps">
+              <a class="linkgps" href="">
+                São luís
+              </a>
+            </div>
+
+            <div class="whatsappoption">
+              <img class="minilogos" src="logowhats.png" alt="logo whatsapp">
+              <a class="linkwhats" href="">Whatsapp</a>
+            </div>
+
+      </section>
+
+  </div>
+  </article>
+
+
+  </div>
+
+
+  </div>
+
+
+
+</body>
+
+</html>

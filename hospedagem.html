@@ -1,0 +1,355 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hospedagem</title>
+    <style>
+body {
+    display: flexbox;
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 4vw;
+    background-color: wheat;
+    justify-content: space-between;
+}
+
+header img {
+    height: 4vw;
+    width: 4vw;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 1vw;
+    margin: auto;
+    font-size: 1.5vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lista1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 a:hover {
+    color: red;
+
+}
+
+.tabelahospedagens {
+    display: block;
+    text-align: center;
+    align-items: center;
+    margin: auto;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h2{
+    font-size: 2vw;
+    margin-top: 0;
+}
+
+h4{
+    font-size: 1vw;
+}
+
+p{
+    font-size: 1vw;
+}
+
+.tabelahospedagens div {
+    background-color: white;
+    width: 70vw;
+    margin: auto;
+    margin-top: 1rem;
+    text-align: left;
+    align-items: center;
+    height: auto;
+    max-height: 80vh;
+    display: flex;
+    overflow: hidden;
+}
+
+.tabelahospedagens div img {
+    width: 20vw;
+}
+
+.tabelahospedagens .divtxt{
+    display: block;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+@media only screen and (min-width: 200px) and (max-width: 1024px) {
+
+body {
+    display: flexbox;
+    background-color: antiquewhite;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100vh;
+}
+
+header {
+    display: flex;
+    width: 100%;
+    height: 5vh;
+    background-color: wheat;
+    justify-content: space-between;
+}
+
+header img {
+    height: 5vh;
+    width: 10vw;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 {
+    display: flex;
+    text-decoration: none;
+    list-style: none;
+    gap: 1vw;
+    margin: left;
+    font-size: 4vw;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.lista1 a {
+    text-decoration: none;
+    color: black;
+}
+
+.lista1 a:hover {
+    color: red;
+
+}
+
+.tabelahospedagens {
+    display: flexbox;
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+    margin: auto;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+h2{
+    font-size: 18px;
+    margin: auto;
+}
+
+h4{
+    font-size: 18px;
+    margin: auto;
+}
+
+p{
+    font-size: 12px;
+    margin: auto;
+}
+
+.tabelahospedagens div {
+    background-color: white;
+    width: 90%;
+    margin: auto;
+    margin-top: 1rem;
+    text-align: left;
+    align-items: center;
+    height: auto;
+    max-height: 80vh;
+    display: block;
+    overflow: hidden;
+}
+
+.tabelahospedagens div img {
+    width: 100%;
+    margin: auto;
+    align-items: center;
+    text-align: center;
+}
+
+.tabelahospedagens .divtxt{
+    display: block;
+    margin: auto;
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+}
+
+    </style>
+  </head>
+  <body>
+    <header>
+      <img class="logo" src="Destinos.png" alt="" />
+      <ul class="lista1">
+        <li><a href="index.html">Home</a></li>
+        <li>
+          <a href="agencias.html">Agências</a>
+        </li>
+        <li>
+          <a href="hospedagem.html"
+            >Hospedagem</a
+          >
+        </li>
+        <li><a href="contato.html">Contato</a></li>
+
+      </ul>
+    </header>
+
+    <main class="tabelahospedagens">
+      <div class="divimg">
+        <img src="Hoteis/hotel (1).jpg" alt="pousada brisa do mar" />
+        <div class="divtxt">
+          <h2>Pousada Brisa do Mar</h2>
+          <h4>Conforto e Tranquilidade à Beira-Mar</h4>
+          <p>
+            Seja bem-vindo à Pousada Brisa do Mar, onde cada detalhe foi pensado
+            para o seu descanso. Localizada a poucos metros da praia, oferecemos
+            suítes aconchegantes, café da manhã regional e atendimento acolhedor
+            para que sua estadia seja inesquecível.
+          </p>
+        </div>
+      </div>
+
+      <div class="divimg">
+        <img src="Hoteis/hotel (2).jpg" alt="hotel solar das águas" />
+        <div class="divtxt">
+          <h2>Hotel Solar das Águas</h2>
+          <h4>Seu Refúgio no Coração da Cidade</h4>
+          <p>
+            O Solar das Águas é a escolha ideal para quem busca conforto,
+            praticidade e uma excelente localização. Estamos no centro, próximos
+            a restaurantes, comércios e pontos turísticos. Aqui, você se sente
+            em casa!
+          </p>
+        </div>
+      </div>
+      <div class="divimg">
+        <img src="Hoteis/hotel (3).jpg" alt="Hotel Vila encantada" />
+        <div class="divtxt">
+          <h2>Vila Encantada</h2>
+          <h4>Natureza, Sossego e Charme</h4>
+          <p>
+            Na Vila Encantada, você acorda com o canto dos pássaros e dorme sob
+            um céu estrelado. Nossa estrutura rústica e charmosa se integra à
+            natureza, proporcionando uma experiência única de paz e conexão.
+          </p>
+        </div>
+      </div>
+
+      <div class="divimg">
+        <img src="Hoteis/hotel (4).jpg" alt="hotel Rota do Sol" />
+        <div class="divtxt">
+          <h2>Hostel Rota do Sol</h2>
+          <h4>Para Viajantes Livres e Descolados</h4>
+          <p>
+            Se você curte fazer novas amizades, economizar sem abrir mão do
+            conforto e ter uma vibe descontraída, o Hostel Rota do Sol é o lugar
+            certo. Quartos compartilhados, cozinha equipada e uma área comum
+            perfeita pra socializar.
+          </p>
+        </div>
+      </div>
+      <div class="divimg">
+        <img src="Hoteis/hotel (5).jpg" alt="Resort paraiso das aguas" />
+        <div class="divtxt">
+          <h2>Resort Paraíso das Águas</h2>
+          <h4>Luxo e Exclusividade</h4>
+          <p>
+            Descubra o melhor da hospitalidade em um ambiente de alto padrão. O
+            Paraíso das Águas oferece piscinas, spa, gastronomia refinada e uma
+            vista de tirar o fôlego. Ideal para quem busca momentos especiais
+            com todo o conforto que merece.
+          </p>
+        </div>
+      </div>
+
+      <div class="divimg">
+        <img src="Hoteis/hotel (6).jpg" alt="Chalés do cerrado" />
+        <div class="divtxt">
+          <h2>Chalés do Cerrado</h2>
+          <h4>Simplicidade com Estilo</h4>
+          <p>
+            Com chalés individuais em meio à natureza, proporcionamos
+            privacidade, aconchego e uma experiência autêntica. Perfeito para
+            casais, famílias ou aventureiros que querem recarregar as energias.
+          </p>
+        </div>
+      </div>
+
+      <div class="divimg">
+        <img src="Hoteis/hotel (7).jpg" alt="Hospedaria São Bento" />
+        <div class="divtxt">
+          <h2>Hospedaria São Bento</h2>
+          <h4>Tradição e Carinho</h4>
+          <p>
+            Mais que uma hospedagem, uma casa. Em nosso espaço, o acolhimento
+            vem em primeiro lugar. Quartos confortáveis, café da manhã
+            caprichado e histórias que se cruzam todos os dias com quem passa
+            por aqui.
+          </p>
+        </div>
+      </div>
+
+      <div class="divimg">
+        <img src="Hoteis/hotel (8).jpg" alt="Casa do Viajante" />
+        <div class="divtxt">
+          <h2>Casa do Viajante</h2>
+          <h4>Aconchego e Liberdade</h4>
+          <p>
+            Pra quem ama viajar sem pressa, a Casa do Viajante oferece quartos
+            confortáveis, ambiente familiar e total liberdade para montar sua
+            própria rotina. Sinta-se como um morador local!
+          </p>
+        </div>
+      </div>
+
+      <div class="divimg">
+        <img src="Hoteis/hotel (9).jpg" alt="Suites Vista do Morro" />
+        <div class="divtxt">
+          <h2>Suites Vista do Morro</h2>
+          <h4>Um Olhar Privilegiado</h4>
+          <p>
+            Acordar com vista panorâmica faz diferença! Nossas suítes oferecem
+            um visual deslumbrante, ambientes modernos e atendimento exclusivo.
+            Uma experiência visual e sensorial que vai ficar na sua memória.
+          </p>
+        </div>
+      </div>
+      
+      <div class="divimg">
+        <img src="Hoteis/hotel (10).jpg" alt="EcoLodge Beira Verde">
+        <div class="divtxt">
+        <h2>EcoLodge Beira Verde</h2>
+        <h4>Sustentabilidade e Bem-estar</h4>
+        <p>
+          Nosso EcoLodge foi pensado para quem valoriza o meio ambiente e
+          busca uma hospedagem consciente. Usamos energia solar,
+          reaproveitamento de água e promovemos o turismo sustentável. Aqui,
+          você descansa com propósito.
+        </p>
+      </div>
+    </div>
+    </main>
+  </body>
+</html>
